@@ -17,6 +17,8 @@
 * **[事件消息一览](https://github.com/OPQBOT/OPQ/wiki/%E4%BA%8B%E4%BB%B6%E4%B8%80%E8%A7%88)**
 * **[下载好友文件](https://github.com/OPQBOT/OPQ/wiki/%E8%8E%B7%E5%8F%96%E5%A5%BD%E5%8F%8B%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BDURL)**
 * **[下载群文件](https://github.com/OPQBOT/OPQ/wiki/%E8%8E%B7%E5%8F%96%E7%BE%A4%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BDURL)**
+* **[设置/取消管理员](https://github.com/OPQBOT/OPQ/wiki/设置取消管理员)**
+
 * ......
 
 ## 其他
