@@ -20,7 +20,7 @@
 * **[下载群文件](https://github.com/OPQBOT/OPQ/wiki/%E8%8E%B7%E5%8F%96%E7%BE%A4%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BDURL)**
 * **[设置/取消管理员](https://github.com/OPQBOT/OPQ/wiki/设置取消管理员)**
 * **[定时任务](https://github.com/OPQBOT/OPQ/wiki/定时任务)**
-
+* **[发送多图](https://github.com/OPQBOT/OPQ/wiki/发送多图)**
 * ......
 
 ## 其他
