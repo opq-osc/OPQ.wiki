@@ -7,7 +7,9 @@
 ## 搭建指南
 
 **Step 1 将项目主页`Plugins`目录的`TimeSilk`目录拉到本地的`Plugins`的目录中**
+
 **Step 2 将项目主页`Plugins`目录的`CronDemo1.lua`文件拉到本地的`CronSchedules`的目录中**
+
 **Step 3 通过WebApi或lua 添加定时任务**
 
 ```
