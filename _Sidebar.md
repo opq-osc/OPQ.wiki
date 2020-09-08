@@ -21,6 +21,7 @@
 * **[设置/取消管理员](https://github.com/OPQBOT/OPQ/wiki/设置取消管理员)**
 * **[定时任务](https://github.com/OPQBOT/OPQ/wiki/定时任务)**
 * **[发送多图](https://github.com/OPQBOT/OPQ/wiki/发送多图)**
+* **[Demo整点语音报时](https://github.com/OPQBOT/OPQ/wiki/Demo整点语音报时)**
 * ......
 
 ## 其他
