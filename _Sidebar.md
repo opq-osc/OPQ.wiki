@@ -25,7 +25,7 @@
 * **[SendMsgV2-发送文本消息](https://github.com/OPQBOT/OPQ/wiki/SendMsgV2文本消息)**
 * **[SendMsgV2-发送图片消息](https://github.com/OPQBOT/OPQ/wiki/SendMSgV2图片消息)**
 * **[SendMsgV2-发送语音消息](https://github.com/OPQBOT/OPQ/wiki/SendMsgV2发语音)**
-* **[SendMsgV2-发送XML/JSON消息]()**
+* **[SendMsgV2-发送Obj消息](https://github.com/OPQBOT/OPQ/wiki/SendMsgV2Obj消息)**
 * **[SendMsgV2-发送转发消息]()**
 * **[SendMsgV2-发送回复消息]()**
 * **[SendMsgV2-消息宏介绍]()**
