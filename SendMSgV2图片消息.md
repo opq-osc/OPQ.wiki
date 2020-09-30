@@ -85,7 +85,13 @@ body(json):
 # FlashPic true 为发送闪照 默认false
 
 ```
+**发送图文消息**
+```
+{"ToUserUid":757360354,"SendToType":2,"SendMsgType":"PicMsg","PicPath":"./demo.jpg","Content":"HelloWorld","FlashPic":true}
 
+#只需增加一个Content字段即可 图文的顺序问题会在消息宏中介绍
+
+```
 
 **发送群秀图**
 ```
