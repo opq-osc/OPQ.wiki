@@ -2,6 +2,8 @@
 
 URL: http://127.0.0.1:8888/v1/LuaApiCaller
 
+method :POST
+
 ##### WebAPi请求参数:
 params:
 ```
