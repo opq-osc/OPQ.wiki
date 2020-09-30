@@ -37,6 +37,24 @@ body(json):
 # SendToType  1 为好友消息 2 发送群消息  3 发送私聊消息
 
 ```
+
+**发送群文本特效字体消息**
+body(json):
+```
+
+{"ToUserUid":123456789,"SendToType":2,"SendMsgType":"TeXiaoTextMsg","Content":"HelloWorld"}
+
+```
+
+
+**给电脑发送消息**
+body(json):
+```
+
+{"ToUserUid":123456789,"SendToType":2,"SendMsgType":"PhoneMsg","Content":"HelloWorld"}
+
+```
+
 #### LuaApi发送文本
 
 **⚠️我就不一一复制发送结构了 WebApi的Json 对应Lua里的table 映射规律是这样的 把Json的字段的引号都去掉 字段值的冒号换成=号 数组[]换成{}⚠️**
