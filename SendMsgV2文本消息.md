@@ -39,6 +39,8 @@ body(json):
 ```
 #### LuaApi发送文本
 
+**⚠️我就不一一复制发送结构了 WebApi的Json 对应Lua里的table 映射规律是这样的 把Json的字段的引号都去掉 字段值的冒号换成=号 数组[]换成{}⚠️**
+
 ```
 if data.Content == "SendMsgV2Test" then
         Api.Api_SendMsgV2( --私聊
