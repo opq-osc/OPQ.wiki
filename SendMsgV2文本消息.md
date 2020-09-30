@@ -37,7 +37,7 @@ body(json):
 # SendToType  1 为好友消息 2 发送群消息  3 发送私聊消息
 
 ```
-#### LuaApi
+#### LuaApi发送文本
 
 ```
 if data.Content == "SendMsgV2Test" then
