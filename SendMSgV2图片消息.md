@@ -99,21 +99,18 @@ body(json):
 
 ```
 
-`⚠️ 可根据自己需要选择是通过网络Url发送还是本地发送 PicMd5s PicPath PicUrl字段 同时存在时 处理优先级依次是  PicMd5s PicUrl PicPath 发送多图仅支持群的md5图片`
-
-
 #### LuaApi 发送图片
 
 **⚠️我就不一一复制发送结构了 WebApi的Json 对应Lua里的table 映射规律是这样的 把Json的字段的引号都去掉 字段值的冒号换成=号 数组[]换成{}⚠️**
 
 ```
 
---WebApi JsonBody {"ToUserUid":123456789,"SendToType":2,"SendMsgType":"PicMsg","PicMd5s":["Tppfy1LzVenJUY1EEUi/BA=="]}
+--WebApi JsonBody {"ToUserUid":123456789,"SendToType":2,"SendMsgType":"PicMsg","PicMd5s":["Tppfy1LzVenJUY1EEUi/BA=="],"Content":"HelloWorld"}
 if data.Content == "SendMsgV2Test" then
         Api.Api_SendMsgV2( --群
             CurrentQQ,
             {
-                ToUserUid = 757360354,
+                ToUserUid = 123456789,
                 SendToType = 2,
                 SendMsgType = "PicMsg",
                 Content = "HelloWorld",
