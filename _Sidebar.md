@@ -29,6 +29,7 @@
 * **[SendMsgV2-发送转发消息](https://github.com/OPQBOT/OPQ/wiki/SendMsgV2转发消息)**
 * **[SendMsgV2-发送回复消息](https://github.com/OPQBOT/OPQ/wiki/SendMsgV2回复消息)**
 * **[SendMsgV2-消息宏介绍](https://github.com/OPQBOT/OPQ/wiki/SendMsgV2消息宏)**
+* **[正向/反向WebSocket](https://github.com/OPQBOT/OPQ/wiki/WebSocket)**
 
 * ......
 
