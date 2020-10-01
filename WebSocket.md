@@ -1,6 +1,6 @@
 ### 正向/反向WebSocket介绍
 
-**框架内置了SoocketIO客户端和服务端,在配合WebApi很容易开发出自己熟悉语言的第三方框架,SocketIO是对Websocket的一种实现,因为内置了一些事件集合,管理起来也比较方便,内置心跳等,所以就没有选用原生的WebSocket, SocketIO协议类似[CMD Playloads]有兴趣的小伙伴可以自己研究一下,下面将从框架作为SocketIO服务端和客户端2种情况介绍**
+* **框架内置了SoocketIO客户端和服务端,在配合WebApi很容易开发出自己熟悉语言的第三方框架,SocketIO是对Websocket的一种实现,因为内置了一些事件集合,管理起来也比较方便,内置心跳等,所以就没有选用原生的WebSocket, SocketIO协议类似[CMD Playloads]有兴趣的小伙伴可以自己研究一下,下面将从框架作为SocketIO服务端和客户端2种情况介绍**
 
 ##### 框架作为SocketIO服务端:
 
@@ -21,6 +21,8 @@
 
 ##### 框架作为SocketIO客户端:
 
-**默认是不启用的通过配置`CoreConf.conf`文件里的 SocketIOUrl = "127.0.0.1:8081" 来启用**
-**当然也可以连接你的原生Websocket,这时你的服务器收到的内容就是类似[CMD Playloads]这个了,并且你还要实现一下心跳ping/pong不然不会长时间连接,还是建议连接SocketIO服务器哦**
-**这个功能为内网用户提供了方便,免去了端口映射,安全性也增加了**
+* **默认是不启用的通过配置`CoreConf.conf`文件里的 SocketIOUrl = "127.0.0.1:8081" 来启用**
+
+* **当然也可以连接你的原生Websocket,这时你的服务器收到的内容就是类似[CMD Playloads]这个了,并且你还要实现一下心跳ping/pong不然不会长时间连接,还是建议连接SocketIO服务器哦**
+
+* **这个功能为内网用户提供了方便,免去了端口映射,安全性也增加了**
