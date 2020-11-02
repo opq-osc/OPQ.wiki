@@ -4,11 +4,11 @@
 * **插件格式化后的代码也就1500行左右,提及110KB左右 香不香自己闻**
 * **插件已实现的功能如图**
 
-![image](https://s1.ax1x.com/2020/11/02/BB6sRP.md.jpg)
+![1](https://camo.githubusercontent.com/ae15e83ba1dc2e1fbe3817a5ca0ea5819479666c/68747470733a2f2f73312e617831782e636f6d2f323032302f31312f30322f4242367352502e6d642e6a7067)
 
-![image](https://s1.ax1x.com/2020/11/02/BBRD0S.jpg)
+![2](https://camo.githubusercontent.com/85560ae51fc1364a1e83f4d4583482d73a78b44f/68747470733a2f2f73312e617831782e636f6d2f323032302f31312f30322f4242524430532e6a7067)
 
-![image](https://s1.ax1x.com/2020/11/02/BBRrTg.jpg)
+![3](https://camo.githubusercontent.com/054a92236196c3220df59453c21207e45ccbf922/68747470733a2f2f73312e617831782e636f6d2f323032302f31312f30322f4242527254672e6a7067)
 
 #### 配置:
 
