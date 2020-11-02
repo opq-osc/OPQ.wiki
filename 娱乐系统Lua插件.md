@@ -1,11 +1,14 @@
 ### 此娱乐插件适用于RST微信框架
 
-* **防止白嫖怪,又不愿意花30分钟学习Lua的同学所有做出了另一款娱乐系统的插件,然而并不兼容OPQ 但是可以通过学习自行修改**
+* **防止白嫖怪,又不愿意花30分钟学习Lua的童鞋所有做出了另一款娱乐系统的插件,然而并不兼容OPQ 但是可以通过学习自行修改**
 * **插件已实现的功能如图**
+
 [![BB6sRP.md.jpg](https://s1.ax1x.com/2020/11/02/BB6sRP.md.jpg)](https://imgchr.com/i/BB6sRP)
 
 #### 配置:
 
 **在Plugins目录下建立Games目录即可其他功能请查阅源码**
+
+🔗 [娱乐系统插件源码](https://github.com/OPQBOT/OPQ/blob/master/GamesDemo.lua)
 
 ------
