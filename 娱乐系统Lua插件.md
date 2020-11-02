@@ -1,9 +1,10 @@
 ### 此娱乐插件适用于RST微信框架
 
 * **防止白嫖怪,又不愿意花30分钟学习Lua的童鞋所有做出了另一款娱乐系统的插件,然而并不兼容OPQ 但是可以通过学习自行修改**
+* **插件格式化后的代码也就1500行左右,提及110KB左右 香不香自己闻**
 * **插件已实现的功能如图**
 
-[![BB6sRP.md.jpg](https://s1.ax1x.com/2020/11/02/BB6sRP.md.jpg)](https://imgchr.com/i/BB6sRP)
+[![BB6sRP.md.jpg](https://s1.ax1x.com/2020/11/02/BB6sRP.md.jpg =300x)](https://imgchr.com/i/BB6sRP)
 
 #### 配置:
 
