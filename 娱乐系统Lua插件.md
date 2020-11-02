@@ -4,7 +4,7 @@
 * **插件格式化后的代码也就1500行左右,提及110KB左右 香不香自己闻**
 * **插件已实现的功能如图**
 
-[![BB6sRP.md.jpg](https://s1.ax1x.com/2020/11/02/BB6sRP.md.jpg =300x)](https://imgchr.com/i/BB6sRP)
+![image](https://s1.ax1x.com/2020/11/02/BB6sRP.md.jpg = 250x)
 
 #### 配置:
 
