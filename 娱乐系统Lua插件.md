@@ -8,12 +8,27 @@
 
 ![2](https://camo.githubusercontent.com/85560ae51fc1364a1e83f4d4583482d73a78b44f/68747470733a2f2f73312e617831782e636f6d2f323032302f31312f30322f4242524430532e6a7067)
 
-![3](https://camo.githubusercontent.com/054a92236196c3220df59453c21207e45ccbf922/68747470733a2f2f73312e617831782e636f6d2f323032302f31312f30322f4242527254672e6a7067)
+![3](https://s1.ax1x.com/2020/11/10/BqrADx.jpg)
+
+![3](https://s1.ax1x.com/2020/11/10/BqrkK1.jpg)
+
+![3](https://s1.ax1x.com/2020/11/10/BqrEb6.jpg)
+
+![3](https://s1.ax1x.com/2020/11/10/BqrZVK.jpg)
+
+
+
 
 #### 配置:
 
 **在Plugins目录下建立Games目录即可其他功能请查阅源码**
 
 🔗 [娱乐系统插件源码](https://github.com/OPQBOT/OPQ/blob/master/GamesDemo.lua)
+
+🔗 [搖骰子插件源码](https://github.com/OPQBOT/OPQ/blob/master/WxDiceGames.lua)
+
+🔗 [點歌插件源码](https://github.com/OPQBOT/OPQ/blob/master/WxGuessMusic.lua)
+
+#### 有興趣的可以加微信 XssBug
 
 ------
