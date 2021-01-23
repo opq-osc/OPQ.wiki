@@ -21,6 +21,7 @@
 * **[设置/取消管理员](https://github.com/OPQBOT/OPQ/wiki/设置取消管理员)**
 * **[定时任务](https://github.com/OPQBOT/OPQ/wiki/定时任务)**
 * **[发送多图](https://github.com/OPQBOT/OPQ/wiki/发送多图)**
+* **[获取用户资料卡片](https://github.com/OPQBOT/OPQ/wiki/获取企鹅卡片资料)**
 * **[Demo整点语音报时](https://github.com/OPQBOT/OPQ/wiki/Demo整点语音报时)**
 * **[SendMsgV2-发送文本消息](https://github.com/OPQBOT/OPQ/wiki/SendMsgV2文本消息)**
 * **[SendMsgV2-发送图片消息](https://github.com/OPQBOT/OPQ/wiki/SendMSgV2图片消息)**
