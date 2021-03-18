@@ -42,7 +42,6 @@ body(json):
 
 ##### 通过本地发送图片:
 
-
 **发送好友图片消息**
 body(json):
 ```
@@ -64,6 +63,27 @@ body(json):
 
 # PicPath 本地路图片路径
 ```
+##### 通过图片Base64编码发送:
+
+**发送好友图片消息**
+body(json):
+```
+{"ToUserUid":123456789,"SendToType":1,"SendMsgType":"PicMsg","PicBase64Buf":"xxxx"}
+
+```
+**发送群图片消息**
+body(json):
+```
+
+{"ToUserUid":123456789,"SendToType":2,"SendMsgType":"PicMsg","PicBase64Buf":"xxx"}
+
+```
+**发送私聊图片**
+body(json):
+```
+
+{"ToUserUid":987654321 ,"GroupID":123456789,"SendToType":3,"SendMsgType":"PicMsg","PicBase64Buf":"xxxx"}
+
 ##### 通过MD5发送图片(可多图):
 
 
