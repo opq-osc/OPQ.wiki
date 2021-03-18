@@ -94,7 +94,7 @@ body(json):
 
 ```
 
-`⚠️ 可根据自己需要选择是通过网络Url发送还是本地发送 PicMd5s PicPath PicUrl字段 同时存在时 处理优先级依次是  PicMd5s PicUrl PicPath 发送多图仅支持群的md5图片`
+`⚠️ 可根据自己需要选择是通过网络Url发送还是本地发送 PicMd5s PicPath PicUrl PicBase64Buf 字段 同时存在时 处理优先级依次是  PicMd5s PicUrl PicPath PicBase64Buf 发送多图仅支持群的md5图片`
 
 **发送群闪照**
 body(json):
