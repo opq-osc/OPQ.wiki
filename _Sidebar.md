@@ -22,7 +22,7 @@
 * **[定时任务](https://github.com/OPQBOT/OPQ/wiki/定时任务)**
 * **[发送多图](https://github.com/OPQBOT/OPQ/wiki/发送多图)**
 * **[戳一戳](https://github.com/OPQBOT/OPQ/wiki/戳一戳)**
-* **[戳一戳](https://github.com/OPQBOT/OPQ/wiki/上传群文件)**
+* **[上传群文件](https://github.com/OPQBOT/OPQ/wiki/上传群文件)**
 * **[获取用户资料卡片](https://github.com/OPQBOT/OPQ/wiki/获取企鹅卡片资料)**
 * **[Demo整点语音报时](https://github.com/OPQBOT/OPQ/wiki/Demo整点语音报时)**
 * **[SendMsgV2-发送文本消息](https://github.com/OPQBOT/OPQ/wiki/SendMsgV2文本消息)**
