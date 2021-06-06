@@ -275,6 +275,84 @@ socketIO.on("OnFriendMsgs", fn)
 socketIO.on("OnEvents", fn)   
 
 # for more information: https://github.com/invisibleroads/socketIO-client
+#注意版本！
+#Flask-SocketIO==4.3.2
+#python-engineio-3.14.2 
+#python-socketio-4.6.1
+
+
+"""
+import eventlet
+import socketio
+
+sio = socketio.Server(logger=True, engineio_logger=True)
+app = socketio.WSGIApp(sio, static_files={
+    '/': {'content_type': 'text/html', 'filename': 'index.html'}
+})
+
+
+@sio.event
+def connect(sid, environ):
+    print('connect ', sid)
+
+
+@sio.on('OnGroupMsgs', namespace='/')
+def OnGroupMsgs(message):
+    ''' 监听群组消息'''
+    print(message)
+
+
+@sio.on('OnFriendMsgs', namespace='/')
+def OnFriendMsgs(message):
+    ''' 监听好友消息 '''
+    print(message)
+
+
+@sio.on('OnEvents', namespace='/')
+def OnEvents(message):
+    ''' 监听相关事件'''
+    print(message)
+
+
+@sio.event
+def disconnect(sid):
+    print('disconnect ', sid)
+
+
+if __name__ == '__main__':
+    eventlet.wsgi.server(eventlet.listen(('', 9999)), app)
+"""
+
+from flask import Flask
+from flask_socketio import SocketIO, emit
+
+app = Flask(__name__)
+app.config['SECRET_KEY'] = 'secret!'
+socketio = SocketIO(app, logger=True, async_mode=None, engineio_logger=True)
+
+
+@app.route('/')
+def index():
+    return 'ok'
+
+
+@socketio.on('OnGroupMsgs')
+def OnGroupMsgs(*message):
+    print('OnGroupMsgs message')
+    print(message)
+   
+
+@socketio.on('OnEvents')
+def OnEvents(message):
+    ''' 监听相关事件'''
+    print(message)
+
+@socketio.on('OnFriendMsgs')
+def OnFriendMsgs(*message):
+    print('OnFriendMsgs message')
+    print(message)
+if __name__ == '__main__':
+    socketio.run(app, port=9999)
 ```
 
 ### Swift 
