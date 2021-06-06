@@ -1,3 +1,4 @@
+> 一般客户端的`EIO`是不允许被覆盖的,如若版本不支持自行降client版本即可(OPQ内置的服务端支持的协议为v3
 ### CPP
 ```cpp
 //C++ code for socket.io
