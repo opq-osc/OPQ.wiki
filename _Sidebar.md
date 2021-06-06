@@ -4,6 +4,8 @@
 * **[常见问题](https://github.com/OPQBOT/OPQ/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)**
 * **[SendMsg错误码](https://github.com/OPQBOT/OPQ/wiki/SendMsg%E9%94%99%E8%AF%AF%E7%A0%81)**
 * **[安装指南](https://github.com/OPQBOT/OPQ/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)**&#8203;**（从这里开始）**
+* **[各语言socket.io-client示例](https://github.com/OPQBOT/OPQ/wiki/%E5%90%84%E8%AF%AD%E8%A8%80socket.io-client%E7%A4%BA%E4%BE%8B)**
+
 ## WEBAPI
 
 * **[API相关](https://github.com/OPQBOT/OPQ/wiki/webapi#API%E7%9A%84%E4%BD%BF%E7%94%A8%E7%AE%80%E4%BB%8B)**
