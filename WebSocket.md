@@ -21,7 +21,7 @@
 
 #### 框架作为SocketIO客户端:
 
-* **默认是不启用的通过配置`CoreConf.conf`文件里的 SocketIOUrl = "127.0.0.1:8081" 来启用**
+* **默认是不启用的通过配置`CoreConf.conf`文件里的 SocketIOUrl = "ws://127.0.0.1:8081/socket.io/?EIO=3&transport=websocket" 来启用**
 
 * **当然也可以连接你的原生Websocket,这时你的服务器收到的内容就是类似[CMD Playloads]这个了,并且你还要实现一下心跳ping/pong不然不会长时间连接,还是建议连接SocketIO服务器哦**
 
