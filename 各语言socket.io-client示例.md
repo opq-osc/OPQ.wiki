@@ -406,3 +406,73 @@ socket.connect()
 // for more information: https://github.com/socketio/socket.io-client-swift
 // for more information: https://github.com/socketio/socket.io-client-swift
 ```
+### Golang
+```golang
+// 因为以前版本的socketio client可能会遇到无法收到消息的问题 所以建议直接使用现成的框架
+package main
+
+import (
+	"crypto/tls"
+	"encoding/json"
+	"fmt"
+	"io/ioutil"
+	"iotqq/model"
+	"log"
+	"net/http"
+	"net/url"
+	"os"
+	"runtime"
+	"strconv"
+	"strings"
+	"time"
+
+	"github.com/graarh/golang-socketio"
+	"github.com/graarh/golang-socketio/transport"
+)
+func main() {
+	var site string
+	var port int
+	port = 8888
+	fmt.Println("IOTQQ插件 - 基于SocketIO V0.0.1")
+	fmt.Println("作者:Enjoy")
+	fmt.Println("\n请输入Iotqq的Web地址(无需http://和端口): ")
+	fmt.Scan(&site)
+	fmt.Println("\n请输入Iotqq的端口号: ")
+	fmt.Scan(&port)
+	fmt.Println("\n请输入QQ机器人账号: ")
+	fmt.Scan(&qq)
+	iotqq.Set(BotUrl, qq)
+	runtime.GOMAXPROCS(runtime.NumCPU())
+	BotUrl = site + ":" + strconv.Itoa(port)
+	c, err := gosocketio.Dial(
+		gosocketio.GetUrl(site, port, false),
+		transport.GetDefaultWebsocketTransport())
+	if err != nil {
+		log.Fatal(err)
+	}
+
+	err = c.On("OnGroupMsgs", func(h *gosocketio.Channel, args interface{}) {
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	err = c.On("OnFriendMsgs", func(h *gosocketio.Channel, args interface{}) {
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	err = c.On(gosocketio.OnDisconnection, func(h *gosocketio.Channel) {
+		log.Fatal("Disconnected")
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	err = c.On(gosocketio.OnConnection, func(h *gosocketio.Channel) {
+		log.Println("连接成功")
+	})
+	if err != nil {
+		log.Fatal(err)
+	}
+	time.Sleep(2 * time.Hour)
+}
+```
