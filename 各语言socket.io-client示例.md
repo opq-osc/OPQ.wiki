@@ -433,8 +433,6 @@ func main() {
 	var site string
 	var port int
 	port = 8888
-	fmt.Println("IOTQQ插件 - 基于SocketIO V0.0.1")
-	fmt.Println("作者:Enjoy")
 	fmt.Println("\n请输入Iotqq的Web地址(无需http://和端口): ")
 	fmt.Scan(&site)
 	fmt.Println("\n请输入Iotqq的端口号: ")
