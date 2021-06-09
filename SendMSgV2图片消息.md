@@ -126,6 +126,8 @@ body(json):
 ```
 
 --WebApi JsonBody {"ToUserUid":123456789,"SendToType":2,"SendMsgType":"PicMsg","PicMd5s":["Tppfy1LzVenJUY1EEUi/BA=="],"Content":"HelloWorld"}
+
+
 if data.Content == "SendMsgV2Test" then
         Api.Api_SendMsgV2( --群
             CurrentQQ,
