@@ -416,7 +416,6 @@ import (
 	"encoding/json"
 	"fmt"
 	"io/ioutil"
-	"iotqq/model"
 	"log"
 	"net/http"
 	"net/url"
@@ -433,9 +432,9 @@ func main() {
 	var site string
 	var port int
 	port = 8888
-	fmt.Println("\n请输入Iotqq的Web地址(无需http://和端口): ")
+	fmt.Println("\n请输入OPQBot的Web地址(无需http://和端口): ")
 	fmt.Scan(&site)
-	fmt.Println("\n请输入Iotqq的端口号: ")
+	fmt.Println("\n请输入OPQBot的端口号: ")
 	fmt.Scan(&port)
 	fmt.Println("\n请输入QQ机器人账号: ")
 	fmt.Scan(&qq)
