@@ -438,7 +438,6 @@ func main() {
 	fmt.Scan(&port)
 	fmt.Println("\n请输入QQ机器人账号: ")
 	fmt.Scan(&qq)
-	iotqq.Set(BotUrl, qq)
 	runtime.GOMAXPROCS(runtime.NumCPU())
 	BotUrl = site + ":" + strconv.Itoa(port)
 	c, err := gosocketio.Dial(
