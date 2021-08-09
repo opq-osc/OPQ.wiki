@@ -37,7 +37,7 @@
 * **[正向/反向WebSocket](https://github.com/OPQBOT/OPQ/wiki/WebSocket)**
 * **[娱乐系统Lua插件](https://github.com/OPQBOT/OPQ/wiki/娱乐系统Lua插件)**
 
-* ......
+* 更多API请使用[API调试插件](https://github.com/OPQBOT/OPQ/wiki/API%E8%B0%83%E8%AF%95%E6%8F%92%E4%BB%B6)导入后查看......
 
 ## 其他
 
