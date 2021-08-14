@@ -29,6 +29,7 @@
   -  **[下载好友文件](https://github.com/OPQBOT/OPQ/wiki/%E8%8E%B7%E5%8F%96%E5%A5%BD%E5%8F%8B%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BDURL)**
   - **[下载群文件](https://github.com/OPQBOT/OPQ/wiki/%E8%8E%B7%E5%8F%96%E7%BE%A4%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BDURL)**
   - **[设置/取消管理员](https://github.com/OPQBOT/OPQ/wiki/设置取消管理员)**
+  - **[入群审核](https://github.com/OPQBOT/OPQ/wiki/入群审核)**
   - **[定时任务](https://github.com/OPQBOT/OPQ/wiki/定时任务)**
   - **[戳一戳](https://github.com/OPQBOT/OPQ/wiki/戳一戳)**
   - **[上传群文件](https://github.com/OPQBOT/OPQ/wiki/上传群文件)**
