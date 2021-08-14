@@ -16,6 +16,7 @@
 ## WEBAPI
 - **[API调试插件](https://github.com/OPQBOT/OPQ/wiki/API%E8%B0%83%E8%AF%95%E6%8F%92%E4%BB%B6)**
 - **[消息宏介绍](https://github.com/OPQBOT/OPQ/wiki/消息宏)**
+- **下面是一些常用的API 更多API请使用[API调试插件](https://github.com/OPQBOT/OPQ/wiki/API%E8%B0%83%E8%AF%95%E6%8F%92%E4%BB%B6)导入后查看......**
 - WEBAPI_V1
   -  [**API相关**](https://github.com/OPQBOT/OPQ/wiki/webapi#API%E7%9A%84%E4%BD%BF%E7%94%A8%E7%AE%80%E4%BB%8B)
   -  [**发送文字**](https://github.com/OPQBOT/OPQ/wiki/%E5%8F%91%E9%80%81%E6%96%87%E5%AD%97%E6%B6%88%E6%81%AF)
@@ -43,7 +44,6 @@
   -  **[SendMsgV2-发送转发消息](https://github.com/OPQBOT/OPQ/wiki/SendMsgV2转发消息)**
   -  **[SendMsgV2-发送回复消息](https://github.com/OPQBOT/OPQ/wiki/SendMsgV2回复消息)**
   
-- **更多API请使用[API调试插件](https://github.com/OPQBOT/OPQ/wiki/API%E8%B0%83%E8%AF%95%E6%8F%92%E4%BB%B6)导入后查看......**
 ## Demo
 - **[Demo整点语音报时](https://github.com/OPQBOT/OPQ/wiki/Demo整点语音报时)**
 ## 其他
