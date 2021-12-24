@@ -84,13 +84,37 @@ body(json):
 
 {"ToUserUid":987654321 ,"GroupID":123456789,"SendToType":3,"SendMsgType":"PicMsg","PicBase64Buf":"xxxx"}
 
+```
 ##### 通过MD5发送图片(可多图):
 
 
 **仅支持群  发送群图片消息**
+**通过上传图片接口取图片信息或者通过收到的图片消息进行整合**
 body(json):
 ```
-{"ToUserUid":123456789,"SendToType":2,"SendMsgType":"PicMsg","PicMd5s":["Tppfy1LzVenJUY1EEUi/BA=="]}
+{
+  "ToUserUid":987654321,
+  "SendToType":2,
+  "Content":"哈哈",
+  "SendMsgType":"PicMsg",
+  "PicMd5s":[
+    {
+      "FileId":2826722046,
+      "PicMd5":"VcI+GuRJgguHVwTqrlqk8w==",
+      "PicSize":8861
+    },
+    {
+      "FileId":2801670139,
+      "PicMd5":"5BFzQoQ+D3qruPEVm+i7HQ==",
+      "PicSize":40944
+    },
+    {
+      "FileId":2380188012,
+      "PicMd5":"MtZQ9ax9CMtwF4npjFverQ==",
+      "PicSize":65846
+    }
+  ]
+}
 
 ```
 

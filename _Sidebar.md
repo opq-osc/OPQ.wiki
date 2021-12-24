@@ -34,6 +34,8 @@
   - **[定时任务](https://github.com/OPQBOT/OPQ/wiki/定时任务)**
   - **[戳一戳](https://github.com/OPQBOT/OPQ/wiki/戳一戳)**
   - **[上传群文件](https://github.com/OPQBOT/OPQ/wiki/上传群文件)**
+  - **[上传群图片](https://github.com/OPQBOT/OPQ/wiki/上传群图片)**
+  - **[上传头像](https://github.com/OPQBOT/OPQ/wiki/上传个人头像)**
   - **[获取用户资料卡片](https://github.com/OPQBOT/OPQ/wiki/获取企鹅卡片资料)**
 - WEBAPI_V2
   -  [**API相关**](https://github.com/OPQBOT/OPQ/wiki/webapi#API%E7%9A%84%E4%BD%BF%E7%94%A8%E7%AE%80%E4%BB%8B)
