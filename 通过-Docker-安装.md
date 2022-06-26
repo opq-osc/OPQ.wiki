@@ -1,11 +1,13 @@
+## Token 申请
+查看 [文档站](https://docs.opqbot.com/guide/manual.html#%E7%94%B3%E8%AF%B7-token)
+下面的 **** 都是这个 token 呢
 ## 直接docker run运行
-注意一下路径`/root/opqbot`请自行修改，需要你先创建好`/root/opqbot/CoreConf.conf`这个文件并且配置好再启动欧~
 ```shell
-docker run -d --name opq -p 8888:8888 -v /root/opqbot/UsersConf:/apps/UsersConf \
-                                      -v /root/opqbot/CoreConf.conf:/apps/CoreConf.conf \
-                                      -v /root/opqbot/Plugins:/apps/Plugins \
-                                      -v /root/opqbot/WebPlugins:/apps/WebPlugins \
-                                      opqbot/opq:latest
+docker run -d --name opq -p 8888:8888 -e token=******* -e port=0.0.0.0:8888 opqbot/opq:latest
+```
+若你需要手动修改配置文件, 注意一下路径`/root/opqbot`请自行修改, 需要你先创建好`/root/opqbot/CoreConf.conf`这个文件并且配置好再启动欧~
+```shell
+docker run -d --name opq -p 8888:8888 -e token=******* -e port=0.0.0.0:8888 -v /root/opqbot/CoreConf.conf:/apps/CoreConf.conf opqbot/opq:latest
 ```
 ## 使用 docker-compose 运行 (推荐)
 ```yml
@@ -17,10 +19,25 @@ docker run -d --name opq -p 8888:8888 -v /root/opqbot/UsersConf:/apps/UsersConf 
       resources:
         limits:
           memory: 100M
+    environment:
+      - token=*******
+      - port=0.0.0.0:8888
+    container_name: opqbot
+```
+若你需要手动修改配置文件, 注意一下路径`/root/opqbot`请自行修改,和上面一样欧~
+```yml
+  opqbot:
+    image: 'opqbot/opq:latest'
+    ports:
+      - '8888:8888'
+    deploy:
+      resources:
+        limits:
+          memory: 100M
     volumes:
-      - './opqbot/UsersConf:/apps/UsersConf'
       - './opqbot/CoreConf.conf:/apps/CoreConf.conf'
-      - './opqbot/Plugins:/apps/Plugins'
-      - './opqbot/WebPlugins:/apps/WebPlugins'
+    environment:
+      - token=*******
+      - port=0.0.0.0:8888
     container_name: opqbot
 ```
