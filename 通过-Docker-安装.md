@@ -5,7 +5,11 @@
 ```shell
 docker run -d --name opq -p 8888:8888 -e token=******* -e port=0.0.0.0:8888 opqbot/opq:latest
 ```
-若你需要手动修改配置文件, 注意一下路径`/root/opqbot`请自行修改, 需要你先创建好`/root/opqbot/CoreConf.conf`这个文件并且配置好再启动欧~
+若你需要手动修改配置文件, 注意一下路径`/root/opqbot`请自行修改
+
+> **Note**
+> 在你想要手动修改配置文件前，你需要先创建好`/root/opqbot/CoreConf.conf`这个文件并且配置好再启动欧~ 否则CoreConf.conf将被删除！
+
 ```shell
 docker run -d --name opq -p 8888:8888 -e token=******* -e port=0.0.0.0:8888 -v /root/opqbot/CoreConf.conf:/apps/CoreConf.conf opqbot/opq:latest
 ```
